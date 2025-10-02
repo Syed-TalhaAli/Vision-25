@@ -1,0 +1,95 @@
+:root {
+  --first-color: hsl(82, 60%, 28%);
+  --title-color: hsl(0, 0%, 15%);
+  --text-color: hsl(0, 0%, 35%);
+  --body-color: hsl(0, 0%, 95%);
+  --container-color: hsl(0, 0%, 100%);
+  --body-font: "Poppins", sens-serif;
+  --h2-font-size: 1.25rem;
+  --small-font-size: 0.813rem;
+  --white-text: #ffffff;
+  --golden-text: #deb647;
+  --brown-color: #a87735;
+  --gray-text: #f6f6f6;
+  --black-text: #000;
+  --icon-size: 1.313rem;
+  --text-main: var(--brown-color);
+}
+
+section {
+  width: 100%;
+  font-family: "Montserrat", sans-serif;
+}
+
+.contentOnVideoAU {
+  position: absolute;
+  left: 50%;
+  top: 80%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.contentOnVideoAU h2 {
+  color: var(--brown-color);
+  font-size: 3rem;
+}
+
+.contentOnVideoAU p {
+  color: var(--gray-text);
+  font-size: 2rem;
+}
+
+.about-video {
+  width: 100%;
+  display: block;
+  height: 85vh;
+  object-fit: cover;
+}
+
+.about-us-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 40px;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.about-us-img img,
+.img img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-heading {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  height: 500px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.about-heading h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: #8b6e3c;
+}
+
+.about-heading p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}

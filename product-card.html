@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crystal Nest - All Products</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="asset/css/header.css" />
+  <link rel="stylesheet" href="asset/css/category.css" />
+  <link rel="stylesheet" href="asset/css/footer.css" />
+  <link rel="stylesheet" href="asset/css/product-card.css" />
+  <link rel="stylesheet" href="asset/css/index.css" />
+  <link rel="stylesheet" href="asset/css/media.css" />
+  <link rel="stylesheet" href="asset/css/navigation.css">
+</head>
+
+<body>
+
+  <div class="navigation">
+    <ul>
+      <li class="list"><a href="index.html">
+          <span class="icon"><i class="fa-solid fa-house"></i></span>
+          <span class="text">Home</span>
+        </a></li>
+      <li class="list"><a href="new_arrival.html">
+          <span class="icon"><i class="fa-solid fa-newspaper"></i></span>
+          <span class="text">New Arrival</span>
+        </a></li>
+      <li class="list"><a href="special-offers.html">
+          <span class="icon"><i class="fa-solid fa-tags"></i></span>
+          <span class="text">Special Offers</span>
+        </a></li>
+      <li class="list active"><a href="product-card.html">
+          <span class="icon"><i class="fa-solid fa-boxes-stacked"></i></span>
+          <span class="text">All Products</span>
+        </a></li>
+      <li class="list"><a href="about-us.html">
+          <span class="icon"><i class="fa-solid fa-user"></i></span>
+          <span class="text">About Us</span>
+        </a></li>
+      <li class="list"><a href="contact-us.html">
+          <span class="icon"><i class="fa-solid fa-phone"></i></span>
+          <span class="text">Contact Us</span>
+        </a></li>
+      <div class="indicator"></div>
+    </ul>
+  </div>
+
+  <div class="wrapper">
+
+    <div class="cursor">
+      <div></div>
+    </div>
+
+    <!-- main screen -->
+
+    <!-- open category toggle -->
+    <div class="collection_wrapper">
+      <div class="close_collection">
+        <strong class="closeCol">&#x2715;</strong>
+      </div>
+      <div class="collection_card1">
+        <ul>
+          <li data-type="earrings">Earrings</li>
+          <li data-type="rings">Rings</li>
+          <li data-type="necklaces">Necklaces</li>
+          <li data-type="bracelets">Bracelets</li>
+        </ul>
+      </div>
+      <div class="collection_card2">
+        <h2>Earings</h2>
+        <div class="collection_images">
+          <img src="asset/images/category/p1.jpg" id="product-image" alt="" />
+        </div>
+        <div class="collection_des">
+          <p>Starting Form : &nbsp; <strong>$169</strong></p>
+          <a href="#" class="view_collection">View Collection</a>
+        </div>
+      </div>
+      <div class="collection_card3">
+        <img src="asset/images/category/p8.webp" class="category_img" alt="" />
+      </div>
+    </div>
+    <!-- close category toggle -->
+
+    <!-- header start -->
+    <header id="hero">
+
+      <div class="logo">
+        <a href="index.html"><img src="asset/images/logo/logo.PNG" alt="" /></a>
+      </div>
+
+      <div class="navbar">
+        <i class="fa-solid fa-xmark" id="closeMenu"></i>
+        <nav>
+          <a href="index.html"><img src="asset/images/logo/logo.PNG" class="sm-logo" alt="logo" /></a>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="new_arrival.html">NEW ARRIVAL</a></li>
+            <li><a href="special-offers.html">SPECIAL OFFER</a></li>
+            <li><a href="product-card.html">PRODUCTS</a></li>
+            <li><a href="about-us.html">ABOUT US</a></li>
+            <li><a href="contact-us.html">CONTACT US</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="cart">
+        <div class="search">
+          <div class="dropdownn">
+            <button class="dropbtn" id="col-type">CATEGORY</button>
+          </div>
+        </div>
+        <i class="fa-solid fa-bars" id="noneMenu"></i>
+        <div class="authWraper" id="auth-wrapper">
+          <button><a href="login.html"><span class="login">Login</span> | <span class="Signup">Sign Up</span></a></button>
+        </div>
+        <a href="cart.html" id="relativeCart"><i class="fa-solid fa-cart-shopping"></i>
+          <span id="countTotalCart">0</span>
+        </a>
+      </div>
+
+
+    </header>
+    <!-- header start -->
+
+    <section>
+      <div class="banner_row">
+        <div class="new-slider-container">
+          <div class="n-slider" id="bannerSlider">
+            <img src="asset/images/All Products/banners/1.jpg" alt="Banner 1" />
+            <img src="asset/images/All Products/banners/2.jpg" alt="Banner 2" />
+            <img src="asset/images/All Products/banners/3.jpg" alt="Banner 3" />
+          </div>
+          <button class="p-n-prev">&#10094;</button>
+          <button class="p-n-next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-3">
+
+      <div class="diary_heading">
+        <h2 class="sections_heading">All Products</h2>
+      </div>
+
+      <div class="products-wrapper">
+
+        <div class="sidebar category_sidebar">
+          <h2 class="heading">Category</h2>
+
+          <ul class="menu">
+
+          </ul>
+
+          <hr />
+        </div>
+
+        <div class="bx-container">
+          
+        </div>
+        <div class="gallery_products">
+      </div>
+      </div>
+    </section>
+
+    
+
+    <footer>
+      <div class="footer-row">
+        <div class="footer-col">
+          <img src="asset/images/logo/logo.PNG" alt="brand logo" class="footer-heading" />
+          <p class="slogan">
+            Distinctive jewellery, designed for those who cherish quality and
+            elegance.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Shop Online</h4>
+          <ul class="footerLinks">
+            <li><a href="#">Jewellery Materials</a></li>
+            <li><a href="#">Sizing Children's jewellery</a></li>
+            <li><a href="#">Delivery & Returns</a></li>
+            <li><a href="#">Order Tracking</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footerLinks">
+            <li><a href="#">Rings</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Earrings</a></li>
+            <li><a href="#">Gold Buckle</a></li>
+            <li><a href="#">Bracelets</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Information</h4>
+          <ul class="footerLinks">
+            <li><a href="#">Order Tracking</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Need Help?</h4>
+          <ul class="contact-list">
+            <li>
+              <strong>Head Office:</strong> 785 15h Street, Office 478,
+              Karachi, Pakistan
+            </li>
+            <li><strong>Tel:</strong> +92333-2991877</li>
+            <li><strong>Email:</strong> contact.crystalnest@gmail.com</li>
+          </ul>
+
+          <div class="footer-icons">
+            <h4>Social</h4>
+            <ul class="social-list">
+              <li><i class="fa-brands fa-facebook-f"></i></li>
+              <li><i class="fa-brands fa-twitter"></i></li>
+              <li><i class="fa-brands fa-linkedin"></i></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footerCopyWriteSec">
+        <p>Crystal Nest © 2025. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Tilt js cdn -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+  <script src="asset/js/product.js"></script>
+  <script src="asset/js/utility.js"></script>
+  <script src="asset/js/DB_PRODUCT.js"></script>
+  <script src="asset/js/checkUserLogin.js"></script>
+</body>
+
+</html>

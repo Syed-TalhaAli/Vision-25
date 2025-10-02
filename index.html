@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crystal Nest</title>
+  <link rel="shortcut icon" href="asset/images/logo/logo.PNG" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="asset/css/index.css" />
+  <link rel="stylesheet" href="asset/css/category.css" />
+  <link rel="stylesheet" href="asset/css/footer.css" />
+  <link rel="stylesheet" href="asset/css/media.css" />
+  <link rel="stylesheet" href="asset/css/wedding.css">
+  <link rel="stylesheet" href="asset/css/navigation.css">
+</head>
+
+<body>
+
+  <div class="navigation">
+    <ul>
+      <li class="list active"><a href="index.html">
+          <span class="icon"><i class="fa-solid fa-house"></i></span>
+          <span class="text">Home</span>
+        </a></li>
+      <li class="list"><a href="new_arrival.html">
+          <span class="icon"><i class="fa-solid fa-newspaper"></i></span>
+          <span class="text">New Arrival</span>
+        </a></li>
+      <li class="list"><a href="special-offers.html">
+          <span class="icon"><i class="fa-solid fa-tags"></i></span>
+          <span class="text">Special Offers</span>
+        </a></li>
+      <li class="list"><a href="product-card.html">
+          <span class="icon"><i class="fa-solid fa-boxes-stacked"></i></span>
+          <span class="text">All Products</span>
+        </a></li>
+      <li class="list"><a href="about-us.html">
+          <span class="icon"><i class="fa-solid fa-user"></i></span>
+          <span class="text">About Us</span>
+        </a></li>
+      <li class="list"><a href="contact-us.html">
+          <span class="icon"><i class="fa-solid fa-phone"></i></span>
+          <span class="text">Contact Us</span>
+        </a></li>
+      <div class="indicator"></div>
+    </ul>
+  </div>
+
+  <div class="wrapper"> <!-- wrapper start -->
+
+
+    <!-- cursor  -->
+    <div class="cursor">
+      <div></div>
+    </div>
+    <!-- cursor/  -->
+
+    <div class="main-screen"> <!-- main screen -->
+
+      <!-- open category toggle -->
+      <div class="collection_wrapper">
+        <div class="close_collection">
+          <strong class="closeCol">&#x2715;</strong>
+        </div>
+        <div class="collection_card1">
+          <ul>
+            <li data-type="earrings">Earrings</li>
+            <li data-type="rings">Rings</li>
+            <li data-type="necklaces">Necklaces</li>
+            <li data-type="bracelets">Bracelets</li>
+          </ul>
+        </div>
+        <div class="collection_card2">
+          <h2>Earings</h2>
+          <div class="collection_images">
+            <img src="asset/images/category/p1.jpg" id="product-image" alt="" />
+          </div>
+          <div class="collection_des">
+            <p>Starting Form : &nbsp; <strong>$169</strong></p>
+            <a href="product-card.html" class="view_collection">View Collection</a>
+          </div>
+        </div>
+        <div class="collection_card3">
+          <img src="asset/images/category/p8.webp" class="category_img" alt="" />
+        </div>
+      </div>
+      <!-- close category toggle -->
+
+      <!-- header start -->
+      <header id="hero">
+        <div class="logo">
+          <a href="index.html"><img src="asset/images/logo/logo.PNG" alt="logo" /></a>
+        </div>
+        <div class="navbar">
+          <i class="fa-solid fa-xmark" id="closeMenu"></i>
+          <nav>
+            <a href="index.html"><img src="asset/images/logo/logo.PNG" class="sm-logo" alt="logo" /></a>
+            <ul>
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="new_arrival.html">NEW ARRIVAL</a></li>
+              <li><a href="special-offers.html">SPECIAL OFFER</a></li>
+              <li><a href="product-card.html">PRODUCTS</a></li>
+              <li><a href="about-us.html">ABOUT US</a></li>
+              <li><a href="contact-us.html">CONTACT US</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="cart">
+          <div class="search">
+            <div class="dropdownn">
+              <button class="dropbtn" id="col-type">Category</button>
+            </div>
+          </div>
+          <div class="authWraper" id="auth-wrapper">
+            <button><a href="login.html"><span class="login">Login</span> | <span class="Signup">Sign
+                  Up</span></a></button>
+          </div>
+          <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i>
+            <span id="countTotalCart">0</span>
+          </a>
+          <i class="fa-solid fa-bars" id="noneMenu"></i>
+        </div>
+
+
+      </header>
+      <!-- header end -->
+
+      <section class="main-screen_sec">
+        <div class="slide-container bigScreen">
+          <video autoplay muted loop class="slider-video active">
+            <source src="asset/video/01-1.mp4" type="video/mp4" />
+          </video>
+          <video autoplay muted loop class="slider-video">
+            <source src="asset/video/02-1.mp4" type="video/mp4" />
+          </video>
+          <video autoplay muted loop class="slider-video">
+            <source src="asset/video/03-1.mp4" type="video/mp4" />
+          </video>
+
+          <span class="prevBtn">&#10094;</span>
+          <span class="nextBtn">&#10095;</span>
+
+          <div class="dotsContainer">
+            <div class="dot active" data-index="0"></div>
+            <div class="dot" data-index="1"></div>
+            <div class="dot" data-index="2"></div>
+          </div>
+        </div>
+
+        <div class="slide-container smallScreen">
+          <video autoplay muted loop class="slider-video smVideo">
+            <source src="asset/video/sm-diamond.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="infite-text">
+          <div class="inf-txt">
+            <img src="asset/images/logo/logo.PNG" alt="#">
+            <h4>Pakistan’s 1st award winning Artificial Jewellery brand</h4>
+            <img src="asset/images/logo/logo.PNG" alt="#">
+            <h4>Best Quality Artificial Jewellery in Pakistan</h4>
+            <img src="asset/images/logo/logo.PNG" alt="#">
+            <h4>Exclusive Designs • Affordable Prices • Trusted Brand</h4>
+            <img src="asset/images/logo/logo.PNG" alt="#">
+            <h4>Pakistan’s 1st award winning Artificial Jewellery brand</h4>
+            <img src="asset/images/logo/logo.PNG" alt="#">
+            <h4>Best Quality Artificial Jewellery in Pakistan</h4>
+            <img src="asset/images/logo/logo.PNG" alt="#">
+            <h4>Exclusive Designs • Affordable Prices • Trusted Brand</h4>
+            <img src="asset/images/logo/logo.PNG" alt="#">
+          </div>
+        </div>
+      </section>
+
+    </div> <!-- main screen -->
+
+    <!-- Shop By Category start -->
+    <section class="collection-sec">
+      <div class="category-head">
+        <h1 class="move-right sections_heading">Collection</h1>
+      </div>
+      <div class="category-data">
+        <div class="category-nav">
+          <ul>
+            <ul>
+              <li>
+                <a href="#" class="active" data-category="diamond">Diamond</a>
+              </li>
+              <li><a href="#" data-category="amber">Amber</a></li>
+              <li><a href="#" data-category="amethyst">Amethyst</a></li>
+              <li><a href="#" data-category="ruby">Ruby</a></li>
+              <li><a href="#" data-category="turquoise">Turquoise</a></li>
+            </ul>
+          </ul>
+        </div>
+        <div class="scroll-hand">
+          <img src="asset/images/Hand.webp" class="hand" alt="hand" />
+        </div>
+        <div class="category-card"></div>
+      </div>
+    </section>
+    <!-- Shop By Category end -->
+
+    <!-- video section  -->
+
+    <section>
+      <div class="videoContainerOverShop">
+        <video autoplay muted loop>
+          <source src="asset/video/home-vid.mp4" type="video/mp4">
+        </video>
+
+        <div class="contentOverShop">
+          <img src="asset/images/logo/logo.PNG" alt="">
+          <h2>Welcome to Crystal Nest</h2>
+          <p>Discover elegance and creativity blended into every piece.
+            From stunning decor to refined craftsmanship — we bring art to your home.</p>
+          <a href="product-card.html" class="shopNowBtn">Shop Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- diary weddin images start -->
+    <section>
+      <div class="diary_heading">
+        <h2 class="sections_heading">Wedding Diaries</h2>
+      </div>
+      <h2>Every jewel tells a love story — let yours shine forever.</h2>
+
+      <div class="wed_container">
+        <div class="wed_card side-card personal active" data-card="personal">
+          <img src="asset/images/wedding/1-1.jpg" alt="">
+        </div>
+
+        <div class="wed_card side-card business" data-card="business">
+          <img src="asset/images/wedding/1-2.jpg" alt="">
+        </div>
+
+        <div class="wed_card side-card freelance" data-card="freelance">
+          <img src="asset/images/wedding/1-3.jpg" alt="">
+        </div>
+
+        <div class="wed_card side-card freelance" data-card="freelance">
+          <img src="asset/images/wedding/1-4.jpg" alt="">
+        </div>
+      </div>
+
+      <!-- <div class="diary_heading">
+        <h2 class="sections_heading">Wedding Diaries</h2>
+      </div>
+
+      <div class="grid_images">
+        <div class="grid_img_card">
+          <img src="asset/images/wedding/1-1.jpg" alt="wedding-image" />
+        </div>
+        <div class="grid_img_card">
+          <img src="asset/images/wedding/1-2.jpg" alt="wedding-image" />
+        </div>
+        <div class="grid_img_card">
+          <img src="asset/images/wedding/1-3.jpg" alt="wedding-image" />
+        </div>
+        <div class="grid_img_card">
+          <img src="asset/images/wedding/1-4.jpg" alt="wedding-image" />
+        </div>
+      </div> -->
+    </section>
+    <!-- diary weddin images end -->
+
+    <!-- feature products  start -->
+    <section style="min-height: 100vh;">
+
+      <div class="diary_heading">
+        <h2 class="sections_heading">Feature Products</h2>
+      </div>
+
+      <div class="feature_products">
+        <div class="product-card">
+          <div class="product-image">
+            <img src="asset/images/special offers/amethyst_ring.png" alt="">
+          </div>
+          <div class="product-content">
+            <div class="product-category">Bangels</div>
+            <h3 class="product-name">Pearl Statement Necklace</h3>
+            <p class="product-description">Luxurious freshwater pearl necklace with gold-plated chain.</p>
+
+            <div class="price-section">
+              <div class="price-container">
+                <span class="current-price">$899</span>
+              </div>
+              <div class="cart-button">
+                <i class="fa-solid fa-cart-plus"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">
+            <img src="asset/images/special offers/amethyst_ring.png" alt="">
+          </div>
+          <div class="product-content">
+            <div class="product-category">Bangels</div>
+            <h3 class="product-name">Pearl Statement Necklace</h3>
+            <p class="product-description">Luxurious freshwater pearl necklace with gold-plated chain.</p>
+
+            <div class="price-section">
+              <div class="price-container">
+                <span class="current-price">$899</span>
+              </div>
+              <div class="cart-button">
+                <i class="fa-solid fa-cart-plus"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">
+            <img src="asset/images/special offers/amethyst_ring.png" alt="">
+          </div>
+          <div class="product-content">
+            <div class="product-category">Bangels</div>
+            <h3 class="product-name">Pearl Statement Necklace</h3>
+            <p class="product-description">Luxurious freshwater pearl necklace with gold-plated chain.</p>
+
+            <div class="price-section">
+              <div class="price-container">
+                <span class="current-price">$899</span>
+              </div>
+              <div class="cart-button">
+                <i class="fa-solid fa-cart-plus"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">
+            <img src="asset/images/special offers/amethyst_ring.png" alt="">
+          </div>
+          <div class="product-content">
+            <div class="product-category">Bangels</div>
+            <h3 class="product-name">Pearl Statement Necklace</h3>
+            <p class="product-description">Luxurious freshwater pearl necklace with gold-plated chain.</p>
+
+            <div class="price-section">
+              <div class="price-container">
+                <span class="current-price">$899</span>
+              </div>
+              <div class="cart-button">
+                <i class="fa-solid fa-cart-plus"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </section>
+    <!-- feature products end -->
+
+    <!-- rating section start -->
+
+    <section class="ratings-sec">
+
+      <div class="container">
+        <div class="stars">
+          <div class="star"></div>
+          <div class="star"></div>
+          <div class="star"></div>
+          <div class="star"></div>
+          <div class="star"></div>
+        </div>
+
+        <h1 class="main-title">What<br>they say</h1>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <p class="testimonial-text">
+              An unforgettable experience! The yacht was pure luxury and the crew took care of every little detail. We
+              can't wait for our next trip. From start to finish, everything was seamless. The service was top-notch,
+              the destinations were breathtaking. Truly a dream come true!
+            </p>
+            <div class="testimonial-author">— Sophia & Daniel, Maldives</div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-text">
+              We celebrated our anniversary on board — it was magical. Private chef, sunset views, crystal-clear
+              waters... absolutely perfect. It felt like having a floating five-star hotel. The yacht was stunning, the
+              staff was so attentive. Best vacation of our lives!
+            </p>
+            <div class="testimonial-author">— Liam & Emily, Dubai</div>
+          </div>
+        </div>
+
+        <div class="stats-section">
+          <div class="stat">
+            <span class="stat-number">1200<sup>+</sup></span>
+            <div class="stat-label">Reviews</div>
+          </div>
+          <div class="stat">
+            <span class="stat-number">10,000<sup>+</sup></span>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- rating section end -->
+
+    <!-- footer section start -->
+    <footer>
+
+      <div class="footer-row">
+        <div class="footer-col">
+          <img src="asset/images/logo/logo.PNG" alt="brand logo" class="footer-heading" />
+          <p class="slogan">
+            Distinctive jewellery, designed for those who cherish quality and
+            elegance.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Shop Online</h4>
+          <ul class="footerLinks">
+            <li><a href="product-card.html">Diamond Jewellry</a></li>
+            <li><a href="product-card.html">Ruby Jewellry</a></li>
+            <li><a href="product-card.html">Amber Jewellry</a></li>
+            <li><a href="product-card.html">Turquoise Jewellry</a></li>
+            <li><a href="product-card.html">Amethyst Jewellry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footerLinks">
+            <li><a href="product-card.html">Rings</a></li>
+            <li><a href="product-card.html">Pendent</a></li>
+            <li><a href="product-card.html">Earrings</a></li>
+            <li><a href="product-card.html">Bracelets</a></li>
+            <li><a href="product-card.html">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Information</h4>
+          <ul class="footerLinks">
+            <li><a href="#">Order Tracking</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Need Help?</h4>
+          <ul class="contact-list">
+            <li>
+              <strong>Head Office:</strong> 785 15h Street, Office 478,
+              Karachi, Pakistan
+            </li>
+            <li><strong>Tel:</strong> +92333-1234567</li>
+            <li><strong>Email:</strong> contact.crystalnest@gmail.com</li>
+          </ul>
+
+          <div class="footer-icons">
+            <h4>Social</h4>
+            <ul class="social-list">
+              <li><i class="fa-brands fa-facebook-f"></i></li>
+              <li><i class="fa-brands fa-twitter"></i></li>
+              <li><i class="fa-brands fa-linkedin"></i></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footerCopyWriteSec">
+        <p>Crystal Nest © 2025. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <!-- footer section end -->
+
+  </div> <!-- wrapper end -->
+
+  <!-- all js files -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+  <!-- js tilt library cdn -->
+  <script src="asset/js/index.js"></script>
+  <script src="asset/js/utility.js"></script>
+  <script src="asset/js/checkUserLogin.js"></script>
+  <script src="asset/js/cart.js"></script>
+</body>
+
+</html>

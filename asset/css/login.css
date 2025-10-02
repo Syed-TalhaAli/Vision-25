@@ -1,0 +1,249 @@
+/* Main Wrapper */
+.formWraper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    width: 100%;
+    gap: 20px;
+    background-color: var(--black-text);
+}
+
+/* Signup Box */
+.form-container {
+    width: 30%;
+    height: 70vh;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    border-radius: 0 30px 0 30px;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 350px;
+}
+
+.form-box h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #a87735;
+    text-align: center;
+    font-weight: bold;
+}
+
+.form-box h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+    text-align: center;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #a87735;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background: #9c641a;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.social-btn img {
+    width: 18px;
+    height: 18px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 1rem;
+}
+
+.login-link a {
+    text-decoration: none;
+    color: #0d3025;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Right Image Section */
+.image-container {
+    width: 30%;
+    position: relative;
+}
+
+.image-container img {
+    width: 100%;
+    height: 70vh;
+    border-radius: 30px 0 30px 0;
+    object-fit: cover;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .formWraper {
+        flex-direction: column;
+    }
+
+    .form-container,
+    .image-container {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Login Popup */
+.loginWrapper {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.login_Form {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login_Form h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #a87735;
+    font-weight: bold;
+}
+
+.login_Form h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.login_Form input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.login_Form .btn {
+    width: 100%;
+    padding: 12px;
+    background: #a87735;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.login_Form .btn:hover {
+    background: #9c641a;
+}
+
+/* Close Button */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    padding: 2px 8px;
+    color: #333;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    background-color: #a87735;
+    color: #fff;
+    border-radius: 50%;
+    padding: 2px 8px;
+}
+
+.alert-container {
+    position: absolute;
+    right: -100%;
+    bottom: 50%;
+    background: #BAE6D0;
+    color: #0d3025;
+    min-width: 200px;
+    z-index: 300033;
+    border-radius: 5px;
+}
+
+.alert-container.show {
+    right: 20px;
+    transition: right 0.5s ease-in-out;
+}
+
+.alert-container.error {
+    background: #E6B8B8;
+    color: #D94A4B;
+}
+
+.alert-container.success {
+    background: #BAE6D0;
+    color: #0d3025;
+}
+
+.alert-container .alertContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    width: 100%;
+}
+
+.inputBox p{
+    color: red;
+    font-size: 16px;
+    text-align: left;
+    margin: 5px 0;
+}

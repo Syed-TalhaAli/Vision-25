@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crystal Nest</title>
+  <link rel="shortcut icon" href="asset/images/logo/logo.PNG" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <!-- font awesome cdn -->
+  <link rel="stylesheet" href="asset/css/index.css" />
+  <link rel="stylesheet" href="asset/css/category.css" />
+  <link rel="stylesheet" href="asset/css/footer.css" />
+  <link rel="stylesheet" href="asset/css/media.css" />
+  <link rel="stylesheet" href="asset/css/checkout.css">
+  <link rel="stylesheet" href="asset/css/navigation.css">
+
+</head>
+
+<body>
+
+  <div class="navigation">
+    <ul>
+      <li class="list active"><a href="index.html">
+          <span class="icon"><i class="fa-solid fa-house"></i></span>
+          <span class="text">Home</span>
+        </a></li>
+      <li class="list"><a href="new_arrival.html">
+          <span class="icon"><i class="fa-solid fa-newspaper"></i></span>
+          <span class="text">New Arrival</span>
+        </a></li>
+      <li class="list"><a href="special-offers.html">
+          <span class="icon"><i class="fa-solid fa-tags"></i></span>
+          <span class="text">Special Offers</span>
+        </a></li>
+      <li class="list"><a href="product-card.html">
+          <span class="icon"><i class="fa-solid fa-boxes-stacked"></i></span>
+          <span class="text">All Products</span>
+        </a></li>
+      <li class="list"><a href="about-us.html">
+          <span class="icon"><i class="fa-solid fa-user"></i></span>
+          <span class="text">About Us</span>
+        </a></li>
+      <li class="list"><a href="contact-us.html">
+          <span class="icon"><i class="fa-solid fa-phone"></i></span>
+          <span class="text">Contact Us</span>
+        </a></li>
+      <div class="indicator"></div>
+    </ul>
+  </div>
+
+  <div class="wrapper"> <!-- wrapper start -->
+
+    <!-- cursor  -->
+    <div class="cursor">
+      <div></div>
+    </div>
+    <!-- cursor/  -->
+
+    <div class="main-screen" id="main-scr"> <!-- main screen -->
+
+      <!-- open category toggle -->
+      <div class="collection_wrapper">
+        <div class="close_collection">
+          <strong class="closeCol">&#x2715;</strong>
+        </div>
+        <div class="collection_card1">
+          <ul>
+            <li data-type="earrings">Earrings</li>
+            <li data-type="rings">Rings</li>
+            <li data-type="necklaces">Necklaces</li>
+            <li data-type="bracelets">Bracelets</li>
+          </ul>
+        </div>
+        <div class="collection_card2">
+          <h2>Earings</h2>
+          <div class="collection_images">
+            <img src="asset/images/category/p1.jpg" id="product-image" alt="" />
+          </div>
+          <div class="collection_des">
+            <p>Starting Form : &nbsp; <strong>$169</strong></p>
+            <a href="#" class="view_collection">View Collection</a>
+          </div>
+        </div>
+        <div class="collection_card3">
+          <img src="asset/images/category/p8.webp" class="category_img" alt="" />
+        </div>
+      </div>
+      <!-- close category toggle -->
+
+      <!-- header start -->
+      <header id="hero">
+        <div class="logo">
+          <a href="index.html"><img src="asset/images/logo/logo.PNG" alt="logo" /></a>
+        </div>
+        <div class="navbar">
+          <i class="fa-solid fa-xmark" id="closeMenu"></i>
+          <nav>
+            <a href="index.html"><img src="asset/images/logo/logo.PNG" class="sm-logo" alt="logo" /></a>
+            <ul>
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="new_arrival.html">NEW ARRIVAL</a></li>
+              <li><a href="special-offers.html">SPECIAL OFFER</a></li>
+              <li><a href="product-card.html">PRODUCTS</a></li>
+              <li><a href="about-us.html">ABOUT US</a></li>
+              <li><a href="contact-us.html">CONTACT US</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="cart">
+          <div class="search">
+            <div class="dropdown">
+              <button class="dropbtn" id="col-type">CATEGORY</button>
+            </div>
+          </div>
+          <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+          <i class="fa-solid fa-bars" id="noneMenu"></i>
+        </div>
+      </header>
+      <!-- header end -->
+
+      <div class="checkout-container" style="margin-top: 1.5rem;">
+        <div class="checkout-header">
+          <h1> <i class="fa-bars fa-cart-shopping"></i> Checkout</h1>
+          <p>Complete your order safely and securely</p>
+        </div>
+
+        <div class="checkout-content">
+
+          <div class="form-section">
+            <form id="checkoutForm">
+
+              <div class="section-title"><i class="fa-solid fa-truck"></i> Shipping Information</div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName"> Name *</label>
+                  <input type="text" id="name" name="name" required>
+                  <div class="error">Please enter your first name</div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+                <div class="error">Please enter a valid email address</div>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required>
+                <div class="error">Please enter a valid phone number</div>
+              </div>
+
+              <div class="form-group">
+                <label for="address">Street Address *</label>
+                <input type="text" id="address" name="address" required>
+                <div class="error">Please enter your address</div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="city">City *</label>
+                  <input type="text" id="city" name="city" required>
+                  <div class="error">Please enter your city</div>
+                </div>
+              </div>
+
+              <div class="section-title"><i class="fa-solid fa-money-check"></i> Payment Method</div>
+
+              <div class="payment-methods">
+                <div class="payment-method">
+                  <input type="radio" id="creditCard" name="paymentMethod" value="card_payment" checked>
+                  <label for="creditCard">
+                    <span class="payment-icon"><i class="fa-solid fa-credit-card"></i></span>
+                    Credit Card / Debit Card
+                  </label>
+                </div>
+                
+                <div class="payment-method">
+                  <input type="radio" id="cash" name="paymentMethod" value="cash">
+                  <label for="cash">
+                    <span class="payment-icon"><i class="fa-solid fa-wallet"></i></span>
+                    Cash on Delivery
+                  </label>
+                </div>
+              </div>
+
+              <div class="card-details active" id="cardDetails">
+                <div class="form-group">
+                  <label for="cardNumber">Card Number *</label>
+                  <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                  <div class="error">Please enter a valid card number</div>
+                </div>
+
+                <div class="form-group">
+                  <label for="cardName">Cardholder Name *</label>
+                  <input type="text" id="cardName" name="cardName" placeholder="John Doe">
+                  <div class="error">Please enter the cardholder name</div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="expiryDate">Expiry Date *</label>
+                    <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/YY" maxlength="5">
+                    <div class="error">Please enter expiry date (MM/YY)</div>
+                  </div>
+                  <div class="form-group">
+                    <label for="cvv">CVV *</label>
+                    <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4">
+                    <div class="error">Please enter CVV</div>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="submit-btn" id="submitBtn">
+                <i class="fa-solid fa-lock"></i> Complete Order
+              </button>
+            </form>
+          </div>
+
+          <div class="order-section">
+            <div class="section-title"><i class="fa-regular fa-rectangle-list"></i> Order Summary</div>
+
+            <div id="orderItems" class="order-items">
+            </div>
+
+            <div class="order-summary">
+              <div class="summary-row total">
+                <span>Total:</span>
+                <span id="grandTotal">$0.00</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- footer section start -->
+    <footer>
+
+      <div class="footer-row">
+        <div class="footer-col">
+          <img src="asset/images/logo/logo.PNG" alt="brand logo" class="footer-heading" />
+          <p class="slogan">
+            Distinctive jewellery, designed for those who cherish quality and
+            elegance.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Shop Online</h4>
+          <ul class="footerLinks">
+            <li><a href="product-card.html">Jewellery Materials</a></li>
+            <li><a href="product-card.html">Sizing Children's jewellery</a></li>
+            <li><a href="product-card.html">Delivery & Returns</a></li>
+            <li><a href="product-card.html">Order Tracking</a></li>
+            <li><a href="product-card.html">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footerLinks">
+            <li><a href="product-card.html">Rings</a></li>
+            <li><a href="product-card.html">Accessories</a></li>
+            <li><a href="product-card.html">Earrings</a></li>
+            <li><a href="product-card.html">Gold Buckle</a></li>
+            <li><a href="product-card.html">Bracelets</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Information</h4>
+          <ul class="footerLinks">
+            <li><a href="#">Order Tracking</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Need Help?</h4>
+          <ul class="contact-list">
+            <li>
+              <strong>Head Office:</strong> 785 15h Street, Office 478,
+              Karachi, Pakistan
+            </li>
+            <li><strong>Tel:</strong> +92333-2991877</li>
+            <li><strong>Email:</strong> contact.crystalnest@gmail.com</li>
+          </ul>
+
+          <div class="footer-icons">
+            <h4>Social</h4>
+            <ul class="social-list">
+              <li><i class="fa-brands fa-facebook-f"></i></li>
+              <li><i class="fa-brands fa-twitter"></i></li>
+              <li><i class="fa-brands fa-linkedin"></i></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footerCopyWriteSec">
+        <p>Crystal Nest © 2025. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <!-- footer section end -->
+
+  </div>
+
+
+  <!-- all js files -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+  <!-- js tilt library cdn -->
+  <script src="asset/js/index.js"></script>
+  <script src="asset/js/utility.js"></script>
+  <script src="asset/js/checkout.js"></script>
+
+</body>
+
+</html>
